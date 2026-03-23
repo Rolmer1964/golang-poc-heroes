@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="StackSpotChecksumCache">
+    <option name="checksumCache">
+      <map>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/handler/hero_handler.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="57350cc89de7afb7075da3beae661ed09c60288637df737e47b7d9fce2816ee5" />
+              <option name="fileSize" value="1245" />
+              <option name="lastModified" value="1774213306992" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/heroClient/heroClient.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="8ccd20c716a775e3779ab569af7c1ea1cb459f838d26cb1995bcff9462c26ffd" />
+              <option name="fileSize" value="2278" />
+              <option name="lastModified" value="1774234025099" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/heroHandler/heroHandler.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="45ba831e0de177ee8ad4db619407b6be40787f1eadfd7fa986f4b000d2db2108" />
+              <option name="fileSize" value="1329" />
+              <option name="lastModified" value="1774234025109" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/heroHandler/hero_handler.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="ded8f9f6681fa5a63ee2a7c7067bae0b6d06a413f39143493c3a0a90b12a5e0f" />
+              <option name="fileSize" value="1135" />
+              <option name="lastModified" value="1774217291180" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/heroService/heroService.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="1a2f256bbe6053f6b5dc0d706bfa5c64f5486111ca7ac3fad6ea5c9819433649" />
+              <option name="fileSize" value="812" />
+              <option name="lastModified" value="1774215447959" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/main.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="3ae230ef4a814c2d11583aa03374523f957eb60884ad9c149300ca9d74a5ad83" />
+              <option name="fileSize" value="78" />
+              <option name="lastModified" value="1774206809720" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/model/hero.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="e90ad9c22a47da38632259d6e1b709a62d3e6d24f0941dc68c63ea39797eb7a9" />
+              <option name="fileSize" value="17" />
+              <option name="lastModified" value="1774204178783" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/model/heroBiography.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="47955480b2432f480b8009d0b0434ea3b062af3d4dcb32a1d3142f7be942be89" />
+              <option name="fileSize" value="493" />
+              <option name="lastModified" value="1774218495678" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/model/heroPowerStats.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="8ae29191d9e899433cc2c8c9496dfe30f1f9460eb05df76a988e42380e5f9a5f" />
+              <option name="fileSize" value="385" />
+              <option name="lastModified" value="1774230802060" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/model/model.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="45e3c83b857d728650bad3eedf6d0559aeea2d2369ebb59064d662f27c3ce221" />
+              <option name="fileSize" value="393" />
+              <option name="lastModified" value="1774217877472" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/routes/routes.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="caa77d3617c036ea0dbbebfad22679c8fe381ab8c4068cd0e284eb25171f4f9f" />
+              <option name="fileSize" value="371" />
+              <option name="lastModified" value="1774223387444" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/server/server.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="aa22f1f128eb079fb6381775f7437834e52c548f9f8fce9c8a90ef3a21704289" />
+              <option name="fileSize" value="364" />
+              <option name="lastModified" value="1774218807030" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../pocheroes:C:/Users/Rolmer/local/pocs/GolandProjects/pocheroes/service/heroService.go">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="39d9e03643a9ff378c1beb680f0a1427a29400edb821402571a78c14727d0709" />
+              <option name="fileSize" value="728" />
+              <option name="lastModified" value="1774217877489" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
